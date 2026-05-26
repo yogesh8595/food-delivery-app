@@ -1,0 +1,11 @@
+@IdentityService_HostAddress = http://localhost:5136
+
+GET {{IdentityService_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{IdentityService_HostAddress}}/todos/1
+Accept: application/json
+
+###
